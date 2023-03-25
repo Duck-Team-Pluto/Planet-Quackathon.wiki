@@ -24,7 +24,8 @@ things you can navigate to from nav bar: back home, list of planets, about this 
 * Cool space music
 * Cool animations and visual excitement
 * Celestial map
-* Dedicated Moon pages
+* Dedicated Moon pages (at least for more 'charismatic' moons)
 * visualization of things other than planets (asteroid belts, orbit paths, rovers...?)
 * External resource page 
 * Embedded videos with information
+* Headshots of us on about page with astronaut helmets
